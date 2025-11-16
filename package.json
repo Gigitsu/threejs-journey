@@ -1,5 +1,5 @@
 {
-  "name": "threejs-journey",
+  "name": "threejs-journey-ex-10",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -17,6 +17,7 @@
     "vite-plugin-restart": "^1.0.0"
   },
   "dependencies": {
+    "lil-gui": "^0.21.0",
     "three": "^0.179.1"
   }
 }
