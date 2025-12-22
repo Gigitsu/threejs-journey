@@ -1,5 +1,5 @@
 {
-  "name": "threejs-journey",
+  "name": "threejs-journey-ex-12",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,8 +9,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "format": "prettier --write .",
-    "setupChapter": "node scripts/setup_chapter.cjs"
+    "format": "prettier --write ."
   },
   "devDependencies": {
     "prettier": "^3.6.2",
@@ -18,7 +17,7 @@
     "vite-plugin-restart": "^1.0.0"
   },
   "dependencies": {
-    "adm-zip": "^0.5.16",
+    "lil-gui": "^0.21.0",
     "three": "^0.179.1"
   }
 }
